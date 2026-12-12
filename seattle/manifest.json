@@ -1,0 +1,175 @@
+{
+ "region": "seattle",
+ "issueTime": 1797102000,
+ "generatedAt": 1797102323,
+ "bounds": {
+  "north": 52.48278022207821,
+  "south": 45.089035564831015,
+  "west": -129.375,
+  "east": -118.125
+ },
+ "motionPxPer10Min": {
+  "dy": -1.0,
+  "dx": 2.0
+ },
+ "growthRatePer10Min": 1.05,
+ "frames": [
+  {
+   "leadMin": 0,
+   "file": "fc+0.png",
+   "validTime": 1797102000,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 5,
+   "file": "fc+5.png",
+   "validTime": 1797102300,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 10,
+   "file": "fc+10.png",
+   "validTime": 1797102600,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 15,
+   "file": "fc+15.png",
+   "validTime": 1797102900,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 20,
+   "file": "fc+20.png",
+   "validTime": 1797103200,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 25,
+   "file": "fc+25.png",
+   "validTime": 1797103500,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 30,
+   "file": "fc+30.png",
+   "validTime": 1797103800,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 40,
+   "file": "fc+40.png",
+   "validTime": 1797104400,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 50,
+   "file": "fc+50.png",
+   "validTime": 1797105000,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 60,
+   "file": "fc+60.png",
+   "validTime": 1797105600,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 70,
+   "file": "fc+70.png",
+   "validTime": 1797106200,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 80,
+   "file": "fc+80.png",
+   "validTime": 1797106800,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 90,
+   "file": "fc+90.png",
+   "validTime": 1797107400,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 100,
+   "file": "fc+100.png",
+   "validTime": 1797108000,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 110,
+   "file": "fc+110.png",
+   "validTime": 1797108600,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 120,
+   "file": "fc+120.png",
+   "validTime": 1797109200,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 135,
+   "file": "fb-1797110100.png",
+   "validTime": 1797110100,
+   "kind": "blend"
+  },
+  {
+   "leadMin": 150,
+   "file": "fb-1797111000.png",
+   "validTime": 1797111000,
+   "kind": "blend"
+  },
+  {
+   "leadMin": 165,
+   "file": "fb-1797111900.png",
+   "validTime": 1797111900,
+   "kind": "blend"
+  },
+  {
+   "leadMin": 180,
+   "file": "fm-1797112800.png",
+   "validTime": 1797112800,
+   "kind": "model"
+  },
+  {
+   "leadMin": 240,
+   "file": "fm-1797116400.png",
+   "validTime": 1797116400,
+   "kind": "model"
+  },
+  {
+   "leadMin": 300,
+   "file": "fm-1797120000.png",
+   "validTime": 1797120000,
+   "kind": "model"
+  },
+  {
+   "leadMin": 360,
+   "file": "fm-1797123600.png",
+   "validTime": 1797123600,
+   "kind": "model"
+  },
+  {
+   "leadMin": 420,
+   "file": "fm-1797127200.png",
+   "validTime": 1797127200,
+   "kind": "model"
+  },
+  {
+   "leadMin": 480,
+   "file": "fm-1797130800.png",
+   "validTime": 1797130800,
+   "kind": "model"
+  }
+ ],
+ "source": "RainViewer (advected nowcast) + NOAA HRRR (model frames), MyWeather.Space",
+ "note": "Forecast frames are computer-projected, not observed.",
+ "modelRun": {
+  "source": "HRRR",
+  "cycleTime": 1797098400,
+  "generatedAt": 1797102323
+ }
+}
