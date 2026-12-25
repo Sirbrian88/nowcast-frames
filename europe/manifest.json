@@ -1,0 +1,116 @@
+{
+ "region": "europe",
+ "issueTime": 1798158600,
+ "generatedAt": 1798162783,
+ "bounds": {
+  "north": 58.813741715707806,
+  "south": 40.97989806962013,
+  "west": -11.25,
+  "east": 22.5
+ },
+ "motionPxPer10Min": {
+  "dy": 0.0,
+  "dx": 0.0
+ },
+ "growthRatePer10Min": 1.0,
+ "frames": [
+  {
+   "leadMin": 0,
+   "file": "fc+0.png",
+   "validTime": 1798158600,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 5,
+   "file": "fc+5.png",
+   "validTime": 1798158900,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 10,
+   "file": "fc+10.png",
+   "validTime": 1798159200,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 15,
+   "file": "fc+15.png",
+   "validTime": 1798159500,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 20,
+   "file": "fc+20.png",
+   "validTime": 1798159800,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 25,
+   "file": "fc+25.png",
+   "validTime": 1798160100,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 30,
+   "file": "fc+30.png",
+   "validTime": 1798160400,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 40,
+   "file": "fc+40.png",
+   "validTime": 1798161000,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 50,
+   "file": "fc+50.png",
+   "validTime": 1798161600,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 60,
+   "file": "fc+60.png",
+   "validTime": 1798162200,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 70,
+   "file": "fc+70.png",
+   "validTime": 1798162800,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 80,
+   "file": "fc+80.png",
+   "validTime": 1798163400,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 90,
+   "file": "fc+90.png",
+   "validTime": 1798164000,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 100,
+   "file": "fc+100.png",
+   "validTime": 1798164600,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 110,
+   "file": "fc+110.png",
+   "validTime": 1798165200,
+   "kind": "advected"
+  },
+  {
+   "leadMin": 120,
+   "file": "fc+120.png",
+   "validTime": 1798165800,
+   "kind": "advected"
+  }
+ ],
+ "source": "RainViewer (advected nowcast, MyWeather.Space)",
+ "note": "Forecast frames are computer-projected, not observed."
+}
